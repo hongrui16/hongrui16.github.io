@@ -69,6 +69,11 @@
 
       .title {
         font-weight: bolder;
+
+        a.title-arxiv {
+          font-weight: normal;
+          white-space: nowrap;
+        }
       }
 
       .author {
