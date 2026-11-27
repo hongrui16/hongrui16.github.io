@@ -6,10 +6,9 @@ subtitle: PhD Student, George Mason University
 
 profile:
   align: right
-  image: 
+  image:
   image_circular: false # crops the image to make it circular
   more_info:
-
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -24,8 +23,9 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-I am a Ph.D. student in Computer Science at [George Mason University](https://cs.gmu.edu/), advised by Prof. [Jana Košecká](https://www.gmu.edu/profiles/kosecka). 
+
+I am a Ph.D. student in Computer Science at [George Mason University](https://cs.gmu.edu/), advised by Prof. [Jana Košecká](https://www.gmu.edu/profiles/kosecka).
 My research focuses on sign language production and translation, 3D pose estimation, video generation, multimodal AI, and generative models.
+During my Ph.D., I have interned at Tencent America, Samsung Research America, and TikTok.
 
 Prior to GMU, I received my M.S. from Huazhong University of Science and Technology (HUST). I then worked as an AI/CV Algorithm Engineer at Zhejiang Dahua Technology and OPPO. Most recently, I was an Algorithm Engineer at [IDEA Research](https://www.idea.edu.cn/), founded by Prof. [Harry Shum](https://www.microsoft.com/en-us/research/people/hshum/), where I was mentored by Prof. [Lei Zhang](https://www.leizhang.org/).
-
