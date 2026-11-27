@@ -10,6 +10,20 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info:
 
+research_areas:
+  - title: Sign Language & Human Motion
+    icon: fa-solid fa-hands-asl-interpreting
+    anchor: topic-sign
+    description: Sign language generation and translation, 3D hand pose, and human motion.
+  - title: Generative Models
+    icon: fa-solid fa-wand-magic-sparkles
+    anchor: topic-generative
+    description: Image, panorama, and video generation with diffusion models and preference RL.
+  - title: Vision-Language Models
+    icon: fa-solid fa-eye
+    anchor: topic-vlm
+    description: Visual grounding, reliability, and sycophancy in vision-language models.
+
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 

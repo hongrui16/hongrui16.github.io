@@ -1,0 +1,245 @@
+/*******************************************************************************
+ * Page background, homepage hero, research cards, and publication accents
+ ******************************************************************************/
+
+$tint-subtle: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
+$tint-soft: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
+$tint-border: color-mix(in srgb, var(--global-theme-color) 20%, transparent);
+
+// Dotted page background with the content sitting on a solid card
+body {
+  background-color: var(--global-page-bg-color);
+  background-image: radial-gradient(color-mix(in srgb, var(--global-theme-color) 18%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-attachment: fixed;
+}
+
+.main-content {
+  background-color: var(--global-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(15, 35, 75, 0.06);
+  padding: 2rem 2.5rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 576px) {
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+  }
+}
+
+// Homepage hero banner
+.post-header.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid $tint-border;
+  padding: 2.5rem 2.5rem 2rem;
+  margin-bottom: 2rem;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--global-theme-color) 18%, var(--global-bg-color)) 0%,
+    color-mix(in srgb, var(--global-theme-color) 6%, var(--global-bg-color)) 55%,
+    var(--global-bg-color) 100%
+  );
+
+  // Fine grid that fades in toward the right
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient($tint-soft 1px, transparent 1px), linear-gradient(90deg, $tint-soft 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000 100%);
+    pointer-events: none;
+  }
+
+  // Soft glow in the top-right corner
+  &::after {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    top: -140px;
+    right: -100px;
+    border-radius: 50%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--global-theme-color) 30%, transparent), transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .post-title {
+    font-size: 2.75rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+
+  .desc {
+    font-size: 1.15rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 1.25rem;
+  }
+
+  @media (max-width: 576px) {
+    padding: 1.5rem 1.25rem;
+
+    .post-title {
+      font-size: 2rem;
+    }
+  }
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid $tint-border;
+    background-color: var(--global-bg-color);
+    color: var(--global-text-color);
+    font-size: 0.9rem;
+    transition:
+      border-color 0.2s,
+      color 0.2s,
+      transform 0.2s;
+
+    i {
+      color: var(--global-theme-color);
+    }
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+  }
+}
+
+// Research area cards
+.research-areas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 0.5rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.research-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem 1.25rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid var(--global-divider-color);
+  border-top: 3px solid var(--global-theme-color);
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+
+  &:hover {
+    color: var(--global-text-color);
+    text-decoration: none;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 35, 75, 0.1);
+    border-color: $tint-border;
+    border-top-color: var(--global-theme-color);
+  }
+
+  .research-card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 10px;
+    background-color: $tint-soft;
+    color: var(--global-theme-color);
+    font-size: 1.15rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .research-card-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+
+  .research-card-desc {
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+}
+
+// Section and topic headings
+h2.section-title {
+  position: relative;
+  margin-top: 2.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 3rem;
+    height: 3px;
+    border-radius: 2px;
+    background-color: var(--global-theme-color);
+  }
+}
+
+.publications h3.topic-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.25rem;
+  margin: 1.75rem 0 0.75rem;
+  color: var(--global-theme-color);
+  scroll-margin-top: 80px;
+
+  i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 8px;
+    background-color: $tint-soft;
+    font-size: 0.95rem;
+  }
+}
+
+// Publication entries: accent bar and tint on hover, text stays aligned
+.publications ol.bibliography li {
+  margin-left: calc(-0.75rem - 3px);
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid transparent;
+  border-radius: 0 8px 8px 0;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+
+  &:hover {
+    border-left-color: var(--global-theme-color);
+    background-color: $tint-subtle;
+  }
+}
