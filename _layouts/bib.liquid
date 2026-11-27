@@ -1,7 +1,11 @@
 ---
 ---
 <div class="row">
-  {% if site.enable_publication_thumbnails %}
+  {% assign show_thumbnail = false %}
+  {% if site.enable_publication_thumbnails and entry.abbr or site.enable_publication_thumbnails and entry.preview %}
+    {% assign show_thumbnail = true %}
+  {% endif %}
+  {% if show_thumbnail %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
@@ -46,7 +50,7 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" class="{% if show_thumbnail %}col-sm-10{% else %}col-sm-12{% endif %}">
     <!-- Title -->
     <div class="title">
       {{ entry.title }}
