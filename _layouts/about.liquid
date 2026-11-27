@@ -63,13 +63,6 @@ layout: default
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
-    
-    <h2>Projects</h2>
-    {% for project in site.data.projects %}
-    <p>
-        <strong><a href="{{ project.url }}">{{ project.title }}</a></strong> — {{ project.description }}
-    </p>
-    {% endfor %}
 
     <!-- Social -->
     {% if page.social %}
