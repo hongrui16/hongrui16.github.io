@@ -1,3 +1,10 @@
 <div class="publications">
-  {% bibliography --group_by none --query @*[selected=true]* %}
+  <h3>Sign Language &amp; Human Motion</h3>
+  {% bibliography --group_by none --query @*[topic=sign]* %}
+
+  <h3>Generative Models</h3>
+  {% bibliography --group_by none --query @*[topic=generative]* %}
+
+  <h3>Vision-Language Models</h3>
+  {% bibliography --group_by none --query @*[topic=vlm]* %}
 </div>
