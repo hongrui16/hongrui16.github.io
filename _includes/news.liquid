@@ -23,6 +23,28 @@
         {% endfor %}
       </table>
     </div>
+    {% if include.limit and page.announcements.scrollable %}
+      <script>
+        // Size the news box to show exactly five rows; the rest scroll
+        (function () {
+          var box = document.querySelector('.news .news-scroll');
+          if (!box) return;
+          function fit() {
+            var rows = box.querySelectorAll('tr');
+            if (rows.length <= 5) {
+              box.style.maxHeight = 'none';
+              return;
+            }
+            var height = 0;
+            for (var i = 0; i < 5; i++) height += rows[i].getBoundingClientRect().height;
+            box.style.maxHeight = Math.ceil(height) + 'px';
+          }
+          fit();
+          window.addEventListener('load', fit);
+          window.addEventListener('resize', fit);
+        })();
+      </script>
+    {% endif %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}
