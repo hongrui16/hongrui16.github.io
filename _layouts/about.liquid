@@ -54,19 +54,6 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
-    <!-- Research areas -->
-    {% if page.research_areas %}
-      <div class="research-areas">
-        {% for area in page.research_areas %}
-          <a class="research-card" href="#{{ area.anchor }}">
-            <span class="research-card-icon"><i class="{{ area.icon }}"></i></span>
-            <span class="research-card-title">{{ area.title }}</span>
-            <span class="research-card-desc">{{ area.description }}</span>
-          </a>
-        {% endfor %}
-      </div>
-    {% endif %}
-
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2 class="section-title">news</h2>

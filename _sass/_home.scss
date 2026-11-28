@@ -129,67 +129,6 @@ body {
   }
 }
 
-// Research area cards
-.research-areas {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 2rem 0 0.5rem;
-
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-  }
-}
-
-.research-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  padding: 1.25rem 1.25rem 1.1rem;
-  border-radius: 12px;
-  border: 1px solid var(--global-divider-color);
-  border-top: 3px solid var(--global-theme-color);
-  background-color: var(--global-card-bg-color);
-  color: var(--global-text-color);
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s,
-    border-color 0.2s;
-
-  &:hover {
-    color: var(--global-text-color);
-    text-decoration: none;
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(15, 35, 75, 0.1);
-    border-color: $tint-border;
-    border-top-color: var(--global-theme-color);
-  }
-
-  .research-card-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.5rem;
-    height: 2.5rem;
-    border-radius: 10px;
-    background-color: $tint-soft;
-    color: var(--global-theme-color);
-    font-size: 1.15rem;
-    margin-bottom: 0.25rem;
-  }
-
-  .research-card-title {
-    font-weight: 600;
-    font-size: 1.05rem;
-  }
-
-  .research-card-desc {
-    color: var(--global-text-color-light);
-    font-size: 0.9rem;
-    line-height: 1.45;
-  }
-}
-
 // Section and topic headings
 h2.section-title {
   position: relative;
