@@ -2,6 +2,8 @@
  * Page background, homepage hero, research cards, and publication accents
  ******************************************************************************/
 
+@use "variables" as v;
+
 $tint-subtle: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
 $tint-soft: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
 $tint-border: color-mix(in srgb, var(--global-theme-color) 20%, transparent);
@@ -241,5 +243,12 @@ h2.section-title {
   &:hover {
     border-left-color: var(--global-theme-color);
     background-color: $tint-subtle;
+  }
+}
+
+// Content width: 80% of the viewport on desktop, capped at max_width
+@media (min-width: 992px) {
+  .container {
+    max-width: min(#{v.$max-content-width}, 80vw);
   }
 }
