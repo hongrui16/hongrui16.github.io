@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Computer Science at **[George Mason University](https://cs.gmu.edu/)**, advised by Prof. **[Jana Košecká](https://www.gmu.edu/profiles/kosecka)**.
+I am a Ph.D. student in Computer Science at [George Mason University](https://cs.gmu.edu/), advised by Prof. **[Jana Košecká](https://www.gmu.edu/profiles/kosecka)**.
 My research focuses on three directions: sign language generation and translation, image and video generation, and vision-language models (VLMs).
 During my Ph.D., I have interned at **Tencent America**, **Samsung Research America**, and **TikTok (US)**.
 
