@@ -191,3 +191,35 @@ h2.section-title {
     max-width: min(#{v.$max-content-width}, 80vw);
   }
 }
+
+// News: compact rows, at most 5 visible before scrolling
+.news {
+  table {
+    margin-bottom: 0;
+  }
+
+  th,
+  td {
+    padding: 0.2rem 0.5rem 0.2rem 0;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+
+  th {
+    width: 6.5rem;
+    white-space: nowrap;
+    font-weight: 600;
+    color: var(--global-text-color-light);
+  }
+
+  img.emoji {
+    height: 1.1em;
+    width: auto;
+    vertical-align: -0.15em;
+  }
+
+  .news-scroll {
+    max-height: calc(5 * (1.5em + 0.4rem));
+    overflow-y: auto;
+  }
+}

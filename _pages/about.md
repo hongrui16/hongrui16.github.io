@@ -15,8 +15,8 @@ social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  scrollable: true # shows up to 5 news items, with a scroll bar for the rest
+  limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
